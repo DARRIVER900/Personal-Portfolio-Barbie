@@ -1,5 +1,6 @@
 import { motion } from "framer-motion";
 import heroBg from "@/assets/vangogh-hero-bg.jpg";
+import profileImg from "@/assets/f1.jpg";
 
 
 const stars = Array.from({ length: 12 }, (_, i) => ({
@@ -57,6 +58,32 @@ const HeroSection = () => {
         >
           <span className="text-gradient-gold">Barbara Daria Rivera Anguiano</span>
         </motion.h1>
+
+        <motion.div
+        className="flex justify-center mb-8"
+        initial={{ opacity: 0, scale: 0.8 }}
+        animate={{ opacity: 1, scale: 1 }}
+        transition={{ delay: 0.55, duration: 0.6 }}
+        >
+      <div className="p-1 rounded-full bg-gradient-to-br from-sunflower-gold via-warm-orange to-lavender-swirl golden-glow">
+    
+      <img
+      src={profileImg}
+      alt="Barbara Daria Rivera Anguiano"
+      className="
+        w-40
+        h-40
+        md:w-48
+        md:h-48
+        rounded-full
+        object-cover
+        border-4
+        border-background
+      "
+    />
+
+    </div>
+    </motion.div>
 
         <motion.p
           className="text-lg md:text-xl text-foreground/70 max-w-xl mx-auto mb-10 font-body leading-relaxed italic"

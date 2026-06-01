@@ -5,19 +5,19 @@ const skillCategories = [
     category: "Frontend",
     accent: "border-sunflower-gold/30",
     dotColor: "bg-sunflower-gold",
-    skills: ["React", "TypeScript", "Tailwind CSS", "HTML/CSS", "JavaScript", "Bootstrap"],
+    skills: ["React", "TypeScript", "Tailwind CSS", "HTML/CSS", "JavaScript", "Bootstrap", "Kotlin", "Android Studio"],
   },
   {
     category: "UI/UX Design",
     accent: "border-lavender-swirl/30",
     dotColor: "bg-lavender-swirl",
-    skills: ["Figma", "Design Systems", "Prototyping", "User Research", "Usability Testing", "Data-informed Design", "UX Metrics", "UXtweak"],
+    skills: ["Design Systems", "Prototyping", "User Research", "Usability Testing", "Data-informed Design", "UX Metrics", "Information Architecture", "User Flows"],
   },
   {
     category: "Tools",
     accent: "border-warm-orange/30",
     dotColor: "bg-warm-orange",
-    skills: ["Git","GitHub", "VS Code", "Jira"],
+    skills: ["Git","GitHub", "VS Code", "Jira", "UXtweak", "FireBase", "Figma", "Canva", "Excel"],
   },
 ];
 

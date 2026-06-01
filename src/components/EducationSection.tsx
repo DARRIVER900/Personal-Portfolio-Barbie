@@ -11,7 +11,12 @@ const education = [
 ];
 
 const courses = [
-  "UI Design with Figma on Udemy (In Progress)",
+  "UI Design with Figma on Udemy (2026)",
+  "English for the Semiconductors Industry Arizona Sate University (2026)",
+  "IATools: Smart Integration, University of Colima (2025)",
+  "Certificate of Participation in ANUIES (2025)",
+  "Mexican Science and Engineering Fair 2024, National Network of State Councils and Agencies for Science and Technology, A.C. (2024",
+  "Robotics Course, University of Colima, School of Telematics (2023)"
 ];
 
 const softSkills = [
@@ -82,7 +87,7 @@ const EducationSection = () => {
               <div className="w-14 h-14 mx-auto mb-6 rounded-2xl bg-secondary flex items-center justify-center">
                 <BookOpen className="w-7 h-7 text-primary" />
               </div>
-              <h3 className="text-xl font-display font-bold text-foreground text-center mb-6">Courses</h3>
+              <h3 className="text-xl font-display font-bold text-foreground text-center mb-6">Courses and Certificates</h3>
               <ul className="space-y-3">
                 {courses.map((course) => (
                   <li key={course} className="flex items-center gap-2 text-sm font-body text-foreground/80">
