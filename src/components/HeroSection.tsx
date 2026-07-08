@@ -47,7 +47,7 @@ const HeroSection = () => {
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 0.3 }}
         >
-          ✦ Personal Portfolio ✦
+          ✦ UI/UX Portfolio ✦
         </motion.p>
 
         <motion.h1
@@ -58,6 +58,15 @@ const HeroSection = () => {
         >
           <span className="text-gradient-gold">Barbara Daria Rivera Anguiano</span>
         </motion.h1>
+        
+        <motion.p
+        className="text-base md:text-lg text-primary font-body tracking-wide mb-6"
+        initial={{ opacity: 0, y: 20 }}
+        animate={{ opacity: 1, y: 0 }}
+        transition={{ delay: 0.48 }}
+        >
+        Software Engineering Student • UI/UX Designer
+        </motion.p>
 
         <motion.div
         className="flex justify-center mb-8"
@@ -91,11 +100,31 @@ const HeroSection = () => {
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 0.6 }}
         >
-          "I design, build and optimize user-centered interfaces using React, TypeScript and modern UI systems."
-          <span className="block text-sm mt-2 not-italic text-muted-foreground">
-            — Frontend / UI Engineer crafting intuitive and impactful digital experiences
-          </span>
+          "I combine Software Engineering and Human-Centered Design to create digital experiences that are intuitive, accessible and socially impactful. 
+          From assistive technologies to UX case studies, my goal is to design products that genuinely improve people's everyday lives."
         </motion.p>
+
+        <motion.div
+        className="flex flex-wrap justify-center gap-3 mb-10"
+        initial={{ opacity: 0 }}
+        animate={{ opacity: 1 }}
+        transition={{ delay: 0.75 }}
+        >
+      {[
+        "UX Research",
+        "Interaction Design",
+        "Prototyping",
+        "Usability Testing",
+        "Frontend Development",
+      ].map((skill) => (
+      <span
+      key={skill}
+      className="px-4 py-2 rounded-full border border-primary/30 bg-secondary/50 text-sm font-body text-muted-foreground"
+    >
+      {skill}
+      </span>
+      ))}
+    </motion.div>
 
         <motion.div
           className="flex flex-wrap gap-4 justify-center"
@@ -103,11 +132,12 @@ const HeroSection = () => {
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 0.8 }}
         >
+
           <a
             href="#proyectos"
             className="px-8 py-3 bg-primary text-primary-foreground font-display font-semibold rounded-full golden-glow hover-float text-sm tracking-wide"
           >
-            View Projects
+            View Case Studies
           </a>
           <a
             href="#sobre-mi"

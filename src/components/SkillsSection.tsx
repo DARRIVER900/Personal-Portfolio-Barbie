@@ -17,7 +17,7 @@ const skillCategories = [
     category: "Tools",
     accent: "border-warm-orange/30",
     dotColor: "bg-warm-orange",
-    skills: ["Git","GitHub", "VS Code", "Jira", "UXtweak", "FireBase", "Figma", "Canva", "Excel"],
+    skills: ["Git","GitHub", "VS Code", "Jira", "UXtweak", "FireBase", "Figma", "Canva", "Excel", "Lovable", "Figma Make", "Stich"],
   },
 ];
 

@@ -32,7 +32,7 @@ const softSkills = [
 
 const EducationSection = () => {
   return (
-    <section id="educacion" className="relative py-28 px-6">
+    <section id="educacion" className="relative pt-12 pb-28 px-6">
       <div className="absolute inset-0 swirl-overlay" />
 
       <div className="relative max-w-5xl mx-auto">

@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import { Mail, Linkedin, Github, Send } from "lucide-react";
+import { FileText, Mail, Linkedin, Github, Send } from "lucide-react";
 
 const contacts = [
   {
@@ -28,6 +28,15 @@ const contacts = [
     color: "from-secondary/40 to-secondary/10",
     borderColor: "border-muted-foreground/30",
     iconColor: "text-foreground",
+  },
+  {
+    icon: FileText,
+    label: "CV",
+    href: "/CV_Design_IU_UX.pdf",
+    description: "View my resume",
+    color: "from-primary/20 to-accent/5",
+    borderColor: "border-primary/30",
+    iconColor: "text-primary",
   },
 ];
 
@@ -60,7 +69,7 @@ const ContactSection = () => {
           </p>
         </motion.div>
 
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
           {contacts.map((contact, index) => (
             <motion.a
               key={contact.label}
