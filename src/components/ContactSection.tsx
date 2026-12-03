@@ -32,7 +32,7 @@ const contacts = [
   {
     icon: FileText,
     label: "CV",
-    href: "/CV_Design_IU_UX.pdf",
+    href: "/CV_GENERAL.pdf",
     description: "View my resume",
     color: "from-primary/20 to-accent/5",
     borderColor: "border-primary/30",
