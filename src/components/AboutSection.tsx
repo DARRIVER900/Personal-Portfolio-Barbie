@@ -29,25 +29,25 @@ import c4 from "../assets/c4.jpeg";
 const focuses = [
   {
     icon: BarChart3,
-    title: "UX Research",
+    title: "Data & Machine Learning",
     description:
-      "Planning and conducting user research through interviews, behavioral studies, card sorting, tree testing and usability evaluations to uncover meaningful insights.",
+      "Working with data to explore patterns, build predictive models and understand problems through analysis, visualization and machine learning..",
     gradient: "from-sage-green to-starry-blue",
   },
 
   {
     icon: Palette,
-    title: "Interaction Design",
+    title: "Human-Centered Technolog",
     description:
-      "Designing intuitive user flows, wireframes, high-fidelity interfaces and interactive prototypes using Human-Centered Design and Design Thinking methodologies.",
+      "Considering accessibility, usability and real user needs when building technology, especially in projects focused on solving everyday and social challenges.",
     gradient: "from-sunflower-gold to-warm-orange",
   },
 
   {
     icon: Code,
-    title: "Design & Development",
+    title: "Software Development",
     description:
-      "Bridging design and implementation by transforming interfaces into responsive web applications using React, TypeScript and modern frontend technologies.",
+      "Building web and mobile applications while exploring different technologies, APIs, databases and development tools to turn ideas into functional solutions..",
     gradient: "from-starry-blue to-lavender-swirl",
   },
 ];
@@ -58,7 +58,7 @@ const journeySlides = [
     title: "Where It All Started",
     subtitle: "Engineering • Robotics",
     description:
-      "My journey into technology began through robotics and software engineering, where I discovered how engineering can improve people's lives. Those early experiences sparked my curiosity about designing solutions with real-world impact.",
+      "My first experiences with technology came through robotics, where I became curious about how ideas could become something tangible. It was one of the experiences that made me realize I wanted to keep building and experimenting with technology.",
 
     images: [r1],
   },
@@ -67,7 +67,7 @@ const journeySlides = [
     title: "Designing for Accessibility",
     subtitle: "Assistive Technology",
     description:
-      "Developing an automated smart cane for visually impaired users introduced me to human-centered problem solving and the importance of designing technology that is inclusive and accessible.",
+      "Building an automated smart cane introduced me to accessibility-focused technology and showed me how engineering decisions can directly affect the way people interact with a solution.",
 
     images: [b1, b2, b3],
   },
@@ -77,7 +77,7 @@ const journeySlides = [
     subtitle: "Access Control System",
 
     description:
-      "Developing an NFC-based access control system strengthened my software engineering skills while teaching me how multidisciplinary collaboration transforms ideas into real products.",
+      "Building an NFC-based access control system gave me the opportunity to work with hardware and software together, strengthening my understanding of how different technical components come together to create a functional system..",
 
     images: [cai1, cai2, cai3, cai4, cai5, t1],
   },
@@ -87,7 +87,7 @@ const journeySlides = [
     subtitle: "ANUIES",
 
     description:
-      "Presenting Water - Leak - Sensor at national competitions strengthened my confidence in communicating ideas and designing technology that addresses real-world challenges.",
+      "Presenting the Water Leak Sensor at national innovation events pushed me outside the technical side of a project. I learned how to explain an idea clearly, defend design decisions and communicate its value to different audiences.",
 
     images: [a1, a2],
   },
@@ -97,17 +97,17 @@ const journeySlides = [
     subtitle: "ADA",
 
     description:
-      "Mentoring young women through the ADA program allowed me to inspire future engineers while strengthening my leadership and communication skills.",
+      "Through the ADA program, I had the opportunity to teach programming to young women interested in technology. Helping them build their first projects reminded me how important confidence and encouragement can be when entering STEM.",
 
     images: [ada1],
   },
 
   {
-    title: "Finding My Passion for UX",
+    title: "Create real solutions with positive impact",
     subtitle: "CareBites",
 
     description:
-      "CareBites marked my transition into UI/UX Design. Through Design Thinking, user research, usability testing and iterative prototyping, I discovered the impact of designing products centered around people's needs.",
+      "CareBites was one of the projects that showed me how research and technology can come together around a real social problem. Working on food waste and food accessibility pushed me to understand the problem beyond the technical solution and design around people's actual needs.",
 
     images: [c1, c2, c3, c4],
   },
@@ -143,10 +143,8 @@ const AboutSection = () => {
           viewport={{ once: true }}
           transition={{ delay: 0.2 }}
         >
-            I believe technology should solve meaningful problems. My background in software
-            engineering and robotics naturally led me to User Experience Design, where I combine
-            research, creativity and development to create intuitive digital products that make
-            a positive impact on people's lives.
+            I’m a Software Engineering student who enjoys learning by building. I like exploring different areas of technology, understanding how things work and turning ideas into practical solutions. 
+            I’m especially drawn to projects where technology can make a meaningful difference.
         </motion.p>
 
         {/* CARDS */}
@@ -186,29 +184,6 @@ const AboutSection = () => {
           ))}
 
         </div>
-
-        <motion.div
-        className="max-w-3xl mx-auto mt-24 text-center"
-        initial={{ opacity: 0, y: 20 }}
-        whileInView={{ opacity: 1, y: 0 }}
-        viewport={{ once: true }}
-        >
-
-       <h3 className="text-2xl font-display font-bold text-gradient-gold mb-6">
-        My Journey
-      </h3>
-
-      <p className="text-muted-foreground leading-relaxed font-body italic">
-          My journey in software engineering began through robotics and accessibility-focused
-          projects such as an automated smart cane for visually impaired users and an NFC-based
-          access control system presented at ANUIES 2025. Over time, I discovered my passion
-          for UI/UX and human-centered design, leading me to develop projects like CareBites,
-          a platform created to reduce food waste and support communities through accessible
-          digital experiences. Today, I focus on designing technology that combines usability,
-          creativity, and meaningful social impact.
-      </p>
-
-      </motion.div>
 
         {/* PERSONAL GALLERY */}
         <JourneyCarousel slides={journeySlides} />

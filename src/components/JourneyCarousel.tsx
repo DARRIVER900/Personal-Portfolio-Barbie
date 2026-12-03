@@ -16,7 +16,7 @@ interface Props {
 
 const JourneyCarousel = ({ slides }: Props) => {
   const [emblaRef, emblaApi] = useEmblaCarousel({
-    loop: false,
+    loop: true,
     align: "center",
     skipSnaps: false,
   });
@@ -47,13 +47,6 @@ const JourneyCarousel = ({ slides }: Props) => {
     emblaApi?.scrollNext();
   }, [emblaApi]);
 
-  const scrollTo = useCallback(
-    (index: number) => {
-      emblaApi?.scrollTo(index);
-    },
-    [emblaApi]
-  );
-
   const renderImages = (images: string[], title: string) => {
 
     // 1 Imagen
@@ -67,7 +60,9 @@ const JourneyCarousel = ({ slides }: Props) => {
           transition={{ duration: .5 }}
           className="
             w-full
-            h-[520px]
+            h-[280px]
+            sm:h-[340px]
+            md:h-[380px]
             object-cover
             rounded-3xl
             hover:scale-[1.02]
@@ -178,14 +173,14 @@ const JourneyCarousel = ({ slides }: Props) => {
 
   return (
   <motion.section
-    className="mt-28"
+    className="mt-16 max-w-3xl mx-auto"
     initial={{ opacity: 0 }}
     whileInView={{ opacity: 1 }}
     viewport={{ once: true }}
   >
     {/* Heading */}
 
-    <div className="text-center mb-12">
+    <div className="text-center mb-8">
 
       <p className="text-sm font-body tracking-[0.3em] uppercase text-primary mb-3">
         ✦ My Story ✦
@@ -201,14 +196,14 @@ const JourneyCarousel = ({ slides }: Props) => {
 
       {/* Navigation */}
 
-      <div className="flex items-center justify-center gap-6 mt-8">
+      <div className="flex items-center justify-center gap-4 mt-6">
 
         <button
           onClick={scrollPrev}
           disabled={!emblaApi?.canScrollPrev()}
           className="
           glass-card
-          p-4
+          p-3
           rounded-full
           border
           border-primary/40
@@ -216,9 +211,11 @@ const JourneyCarousel = ({ slides }: Props) => {
           hover:scale-110
           transition-all
           duration-300
+          disabled:opacity-40
+          disabled:cursor-not-allowed
           "
         >
-        <ChevronLeft className="w-7 h-7 text-sunflower-gold" />
+        <ChevronLeft className="w-6 h-6 text-sunflower-gold" />
         </button>
 
         <div className="text-center">
@@ -241,14 +238,17 @@ const JourneyCarousel = ({ slides }: Props) => {
             glass-card
             p-3
             rounded-full
+            border
+            border-primary/40
+            hover:border-primary
             hover:scale-110
-            transition
+            transition-all
             duration-300
             disabled:opacity-40
             disabled:cursor-not-allowed
           "
         >
-          <ChevronRight className="w-7 h-7 text-sunflower-gold" />
+          <ChevronRight className="w-6 h-6 text-sunflower-gold" />
         </button>
 
       </div>
@@ -273,7 +273,7 @@ const JourneyCarousel = ({ slides }: Props) => {
             }`}
           >
 
-            <div className="glass-card px-8 pt-8 pb-6 md:px-10 md:pt-10 md:pb-6">
+            <div className="glass-card px-6 pt-6 pb-5 md:px-8 md:pt-8 md:pb-6">
 
               {/* Images */}
 
@@ -281,7 +281,7 @@ const JourneyCarousel = ({ slides }: Props) => {
 
               {/* Text */}
 
-              <div className="mt-16 text-center">
+              <div className="mt-8 text-center">
 
                 <p className="text-primary uppercase tracking-[0.25em] text-sm mb-2">
                   {slide.subtitle}
@@ -296,32 +296,6 @@ const JourneyCarousel = ({ slides }: Props) => {
                 </p>
 
               </div>
-
-            </div>
-
-            <div className="flex w-full justify-center items-center gap-3 mt-2 px-4 overflow-visible">
-
-              {slides.map((_, indicatorIndex) => (
-
-                <button
-                  key={indicatorIndex}
-                  onClick={() => scrollTo(indicatorIndex)}
-                  aria-label={`Go to slide ${indicatorIndex + 1}`}
-                  className={`
-                    shrink-0
-                    rounded-full
-                    transition-all
-                    duration-300
-
-                    ${
-                      indicatorIndex === selectedIndex
-                        ? "w-8 h-3 bg-primary"
-                        : "w-3 h-3 bg-primary/30 hover:bg-primary/60"
-                    }
-                  `}
-                />
-
-              ))}
 
             </div>
 

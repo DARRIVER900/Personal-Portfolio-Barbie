@@ -47,7 +47,7 @@ const HeroSection = () => {
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 0.3 }}
         >
-          ✦ UI/UX Portfolio ✦
+          ✦ Personal Portfolio ✦
         </motion.p>
 
         <motion.h1
@@ -65,7 +65,7 @@ const HeroSection = () => {
         animate={{ opacity: 1, y: 0 }}
         transition={{ delay: 0.48 }}
         >
-        Software Engineering Student • UI/UX Designer
+        Software Engineering Student
         </motion.p>
 
         <motion.div
@@ -100,8 +100,8 @@ const HeroSection = () => {
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 0.6 }}
         >
-          "I combine Software Engineering and Human-Centered Design to create digital experiences that are intuitive, accessible and socially impactful. 
-          From assistive technologies to UX case studies, my goal is to design products that genuinely improve people's everyday lives."
+          "I’m a Software Engineering student who enjoys turning real-world problems into practical technology. I combine software development, data-driven problem solving and human-centered thinking to build solutions that are useful, accessible and meaningful.
+          From web and mobile applications to machine learning and IoT, I’m always looking for new ways to learn, build and create technology with a purpose."
         </motion.p>
 
         <motion.div

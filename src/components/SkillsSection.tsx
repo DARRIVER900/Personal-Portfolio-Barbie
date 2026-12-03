@@ -2,23 +2,29 @@ import { motion } from "framer-motion";
 
 const skillCategories = [
   {
-    category: "Frontend",
+    category: "Software Development",
     accent: "border-sunflower-gold/30",
     dotColor: "bg-sunflower-gold",
-    skills: ["React", "TypeScript", "Tailwind CSS", "HTML/CSS", "JavaScript", "Bootstrap", "Kotlin", "Android Studio"],
+    skills: ["React", "TypeScript", "Tailwind CSS", "HTML/CSS", "JavaScript", "Bootstrap", "Kotlin", "Android Studio", "REST APIs"],
   },
   {
     category: "UI/UX Design",
     accent: "border-lavender-swirl/30",
     dotColor: "bg-lavender-swirl",
-    skills: ["Design Systems", "Prototyping", "User Research", "Usability Testing", "Data-informed Design", "UX Metrics", "Information Architecture", "User Flows"],
+    skills: ["Design Systems", "Prototyping", "User Research", "Usability Testing", "UX Metrics", "Information Architecture", "User Flows"],
   },
   {
-    category: "Tools",
+    category: "Data & Machine Learning",
     accent: "border-warm-orange/30",
     dotColor: "bg-warm-orange",
-    skills: ["Git","GitHub", "VS Code", "Jira", "UXtweak", "FireBase", "Figma", "Canva", "Excel", "Lovable", "Figma Make", "Stich"],
+    skills: ["Pandas","Numpy", "Matplolib", "scikit-learn", "Tensor-Flow", "LSTM", "Data Analysis", "Data Visualization", "Machine Learning"],
   },
+    {
+    category: "Databases & Tools",
+    accent: "border-warm-orange/30",
+    dotColor: "bg-warm-orange",
+    skills: ["SQL", "NoSQL", "Git","GitHub", "VS Code", "Jira", "Linux", "Firebase", "FireStore", "Figma", "Excel", "Lovable", "NodeJs"]
+  }
 ];
 
 const SkillsSection = () => {
